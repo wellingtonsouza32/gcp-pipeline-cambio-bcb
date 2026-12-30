@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Dados locais, credenciais e ambiente virtual
+data/
+*.json
+.venv/
